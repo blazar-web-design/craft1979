@@ -1,6 +1,11 @@
 {
-  "syncedAt": "2026-11-27T22:36:19.786Z",
+  "syncedAt": "2026-11-28T21:38:15.212Z",
   "sources": [
+    {
+      "youtubeId": "IvTXQpUpFRU",
+      "publishedAt": "2026-11-28",
+      "description": "The first CRAFT (1979) commentaries now on YouTube! CompleteSpy, Iranderal, and I go back to Episode 3, the point. We talk through how the episode came toget..."
+    },
     {
       "youtubeId": "-B4R394aPMo",
       "publishedAt": "2026-11-21",
@@ -70,28 +75,23 @@
       "youtubeId": "HTBYnhCHH7M",
       "publishedAt": "2026-07-25",
       "description": "full episode 6 is out! thanks for the support everyone! Check out more on https://latentdiffusion.tv - If you'd like you can support and get Early access, BT..."
-    },
-    {
-      "youtubeId": "2VizrC57_AY",
-      "publishedAt": "2026-07-25",
-      "description": "Head to https://latentdiffusion.tv for more!!"
     }
   ],
   "thumbnails": {
-    "-B4R394aPMo": "/images/episode-15-thumb.jpg",
-    "JfC5fCe1uwc": "/images/episode-14-thumb.jpg",
-    "RlhGKn2739E": "/images/episode-13-thumb.jpg",
-    "AWHyA2hiauQ": "/images/episode-12-thumb.jpg",
-    "tqWFG8GfcRg": "/images/episode-11-thumb.jpg",
-    "bd1EXlpmGq8": "/images/episode-10-thumb.jpg",
-    "rEjtwPCZinU": "/images/episode-9-thumb.jpg",
-    "S-SY22BSD8Y": "/images/episode-8-thumb.jpg",
-    "3_jTn0LUO3M": "/images/episode-7-thumb.jpg",
-    "tG-mpOxyYaM": "/images/episode-6-thumb.jpg",
-    "ydMoxeikPsg": "/images/episode-5-thumb.jpg",
-    "bOUHhf3Qrfo": "/images/episode-4-thumb.jpg",
-    "-ANTA352tis": "/images/episode-3-thumb.jpg",
-    "HTBYnhCHH7M": "/images/episode-2-thumb.jpg",
-    "2VizrC57_AY": "/images/episode-1-thumb.jpg"
+    "IvTXQpUpFRU": "/images/episode-15-thumb.jpg",
+    "-B4R394aPMo": "/images/episode-14-thumb.jpg",
+    "JfC5fCe1uwc": "/images/episode-13-thumb.jpg",
+    "RlhGKn2739E": "/images/episode-12-thumb.jpg",
+    "AWHyA2hiauQ": "/images/episode-11-thumb.jpg",
+    "tqWFG8GfcRg": "/images/episode-10-thumb.jpg",
+    "bd1EXlpmGq8": "/images/episode-9-thumb.jpg",
+    "rEjtwPCZinU": "/images/episode-8-thumb.jpg",
+    "S-SY22BSD8Y": "/images/episode-7-thumb.jpg",
+    "3_jTn0LUO3M": "/images/episode-6-thumb.jpg",
+    "tG-mpOxyYaM": "/images/episode-5-thumb.jpg",
+    "ydMoxeikPsg": "/images/episode-4-thumb.jpg",
+    "bOUHhf3Qrfo": "/images/episode-3-thumb.jpg",
+    "-ANTA352tis": "/images/episode-2-thumb.jpg",
+    "HTBYnhCHH7M": "/images/episode-1-thumb.jpg"
   }
 }
