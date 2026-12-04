@@ -1,6 +1,16 @@
 {
-  "syncedAt": "2026-12-03T16:24:24.966Z",
+  "syncedAt": "2026-12-04T21:54:38.128Z",
   "sources": [
+    {
+      "youtubeId": "fI-LCqjgRfo",
+      "publishedAt": "2026-12-04",
+      "description": "The CRAFT (1979) MOVIE Remaster comes out tomorrow at 10am PST! Be there! It is all 10 episodes combined, with continuity fixes, texture and quality upgrades..."
+    },
+    {
+      "youtubeId": "t7Y2038DgV4",
+      "publishedAt": "2026-12-03",
+      "description": "THE FULL FIRST SEASON OF CRAFT, NOW AS ONE FEATURE-LENGTH FILM!!"
+    },
     {
       "youtubeId": "IvTXQpUpFRU",
       "publishedAt": "2026-11-28",
@@ -65,33 +75,23 @@
       "youtubeId": "bOUHhf3Qrfo",
       "publishedAt": "2026-08-15",
       "description": "full episode 7 is out! thanks for the support everyone! Check out more on https://latentdiffusion.tv - If you'd like you can support and get Early access, BT..."
-    },
-    {
-      "youtubeId": "-ANTA352tis",
-      "publishedAt": "2026-08-15",
-      "description": "Head to https://latentdiffusion.tv for more!!"
-    },
-    {
-      "youtubeId": "HTBYnhCHH7M",
-      "publishedAt": "2026-07-25",
-      "description": "full episode 6 is out! thanks for the support everyone! Check out more on https://latentdiffusion.tv - If you'd like you can support and get Early access, BT..."
     }
   ],
   "thumbnails": {
-    "IvTXQpUpFRU": "/images/episode-15-thumb.jpg",
-    "-B4R394aPMo": "/images/episode-14-thumb.jpg",
-    "JfC5fCe1uwc": "/images/episode-13-thumb.jpg",
-    "RlhGKn2739E": "/images/episode-12-thumb.jpg",
-    "AWHyA2hiauQ": "/images/episode-11-thumb.jpg",
-    "tqWFG8GfcRg": "/images/episode-10-thumb.jpg",
-    "bd1EXlpmGq8": "/images/episode-9-thumb.jpg",
-    "rEjtwPCZinU": "/images/episode-8-thumb.jpg",
-    "S-SY22BSD8Y": "/images/episode-7-thumb.jpg",
-    "3_jTn0LUO3M": "/images/episode-6-thumb.jpg",
-    "tG-mpOxyYaM": "/images/episode-5-thumb.jpg",
-    "ydMoxeikPsg": "/images/episode-4-thumb.jpg",
-    "bOUHhf3Qrfo": "/images/episode-3-thumb.jpg",
-    "-ANTA352tis": "/images/episode-2-thumb.jpg",
-    "HTBYnhCHH7M": "/images/episode-1-thumb.jpg"
+    "fI-LCqjgRfo": "/images/episode-15-thumb.jpg",
+    "t7Y2038DgV4": "/images/episode-14-thumb.jpg",
+    "IvTXQpUpFRU": "/images/episode-13-thumb.jpg",
+    "-B4R394aPMo": "/images/episode-12-thumb.jpg",
+    "JfC5fCe1uwc": "/images/episode-11-thumb.jpg",
+    "RlhGKn2739E": "/images/episode-10-thumb.jpg",
+    "AWHyA2hiauQ": "/images/episode-9-thumb.jpg",
+    "tqWFG8GfcRg": "/images/episode-8-thumb.jpg",
+    "bd1EXlpmGq8": "/images/episode-7-thumb.jpg",
+    "rEjtwPCZinU": "/images/episode-6-thumb.jpg",
+    "S-SY22BSD8Y": "/images/episode-5-thumb.jpg",
+    "3_jTn0LUO3M": "/images/episode-4-thumb.jpg",
+    "tG-mpOxyYaM": "/images/episode-3-thumb.jpg",
+    "ydMoxeikPsg": "/images/episode-2-thumb.jpg",
+    "bOUHhf3Qrfo": "/images/episode-1-thumb.jpg"
   }
 }
