@@ -1,15 +1,15 @@
 {
-  "syncedAt": "2026-12-04T21:54:38.128Z",
+  "syncedAt": "2026-12-05T21:49:33.259Z",
   "sources": [
+    {
+      "youtubeId": "t7Y2038DgV4",
+      "publishedAt": "2026-12-05",
+      "description": "THE FULL FIRST SEASON OF CRAFT, NOW AS ONE FEATURE-LENGTH FILM!!"
+    },
     {
       "youtubeId": "fI-LCqjgRfo",
       "publishedAt": "2026-12-04",
       "description": "The CRAFT (1979) MOVIE Remaster comes out tomorrow at 10am PST! Be there! It is all 10 episodes combined, with continuity fixes, texture and quality upgrades..."
-    },
-    {
-      "youtubeId": "t7Y2038DgV4",
-      "publishedAt": "2026-12-03",
-      "description": "THE FULL FIRST SEASON OF CRAFT, NOW AS ONE FEATURE-LENGTH FILM!!"
     },
     {
       "youtubeId": "IvTXQpUpFRU",
@@ -78,8 +78,8 @@
     }
   ],
   "thumbnails": {
-    "fI-LCqjgRfo": "/images/episode-15-thumb.jpg",
-    "t7Y2038DgV4": "/images/episode-14-thumb.jpg",
+    "t7Y2038DgV4": "/images/episode-15-thumb.jpg",
+    "fI-LCqjgRfo": "/images/episode-14-thumb.jpg",
     "IvTXQpUpFRU": "/images/episode-13-thumb.jpg",
     "-B4R394aPMo": "/images/episode-12-thumb.jpg",
     "JfC5fCe1uwc": "/images/episode-11-thumb.jpg",
